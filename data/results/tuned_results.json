@@ -1,0 +1,54 @@
+{
+  "best_model": "RandomForest",
+  "best_params": {
+    "model__max_depth": null,
+    "model__min_samples_leaf": 1,
+    "model__min_samples_split": 2,
+    "model__n_estimators": 200
+  },
+  "best_rmse": 0.6166948029876277,
+  "best_r2": 0.48224069431042726,
+  "all_tuned_models": [
+    {
+      "Model": "RandomForest",
+      "Best_Params": {
+        "model__max_depth": null,
+        "model__min_samples_leaf": 1,
+        "model__min_samples_split": 2,
+        "model__n_estimators": 200
+      },
+      "Test_RMSE": 0.6166948029876277,
+      "Test_R2": 0.48224069431042726
+    },
+    {
+      "Model": "GradientBoosting",
+      "Best_Params": {
+        "model__learning_rate": 0.1,
+        "model__max_depth": 5,
+        "model__min_samples_leaf": 2,
+        "model__min_samples_split": 5,
+        "model__n_estimators": 200
+      },
+      "Test_RMSE": 0.6698865439047035,
+      "Test_R2": 0.38907226126934824
+    },
+    {
+      "Model": "DecisionTree",
+      "Best_Params": {
+        "model__max_depth": 5,
+        "model__min_samples_leaf": 4,
+        "model__min_samples_split": 2
+      },
+      "Test_RMSE": 0.7254233170634942,
+      "Test_R2": 0.28357561782574436
+    },
+    {
+      "Model": "Ridge",
+      "Best_Params": {
+        "model__alpha": 1
+      },
+      "Test_RMSE": 0.7947053388490715,
+      "Test_R2": 0.14019573047827893
+    }
+  ]
+}

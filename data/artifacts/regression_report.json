@@ -1,0 +1,14 @@
+{
+  "timestamp": "2025-10-11 03:07:29",
+  "best_params": {
+    "model__max_depth": 20,
+    "model__min_samples_leaf": 1,
+    "model__n_estimators": 200
+  },
+  "best_cv_rmse": 0.6468175619654878,
+  "test_metrics": {
+    "rmse": 0.618486316595276,
+    "mae": 0.4576015140421496,
+    "r2": 0.4792281177551634
+  }
+}

@@ -84,9 +84,9 @@ def predict(data: WineFeatures):
     return {
         "predicted_quality": round(predicted_quality, 2),
         "interpretation": (
-            "High quality wine 🍷" if predicted_quality >= 6.8 else
-            "Average quality wine 🍇" if predicted_quality >= 5.4 else
-            "Low quality wine 🍷"
+            "High quality wine" if predicted_quality >= 6.8 else
+            "Average quality wine" if predicted_quality >= 5.4 else
+            "Low quality wine"
         )
     }
 

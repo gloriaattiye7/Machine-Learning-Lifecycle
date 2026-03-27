@@ -1,11 +1,5 @@
 # Machine Learning lifecycle Project
 ## Wine Quality Prediction
-
-## Team
-- **Markus Tiedemann**
-- **Gloria Attiye**
-- **Edobor Yemi Aisosa**
-
 ---
 
 ## Project Description
